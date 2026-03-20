@@ -1,0 +1,355 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+body {
+    background-image: url(/pic/background.png);
+    opacity: 1.5;
+}
+
+
+
+
+
+
+
+header {
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+}
+
+
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: flex-end;
+    background-color: white;
+
+
+
+}
+
+ul li {
+    padding: 15px;
+    margin: 9px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+li:hover {
+    background-color: rgb(19, 5, 5);
+    cursor: pointer;
+    border-radius: 40px;
+    color: white;
+}
+
+
+
+nav img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50px;
+    border-radius: 50px;
+    margin: 4px 34px;
+    width: 60px;
+}
+
+#front-End {
+    background-image: url(/pic/background.png);
+    background-repeat: no-repeat;
+    background-position-y: 100%;
+    background-size: 100%;
+    margin: 0px;
+    position: relative;
+    height: 411px;
+    bottom: 42px;
+}
+
+
+.shaheen {
+    position: relative;
+    bottom: 44px;
+    left: 95px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+.front-end {
+    font-size: 2.5em;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-weight: bold;
+    margin: 25px;
+    position: relative;
+    top: 55px;
+}
+
+.front-end span {
+    color: rgb(155, 221, 56);
+}
+
+.para {
+    width: 348px;
+    margin: 66px 30px;
+}
+
+.para button {
+    border-radius: 15px;
+    margin: 22px;
+    padding: 6px;
+    color: white;
+    font-weight: bold;
+    background-color: green;
+    animation: button 1s infinite 1s ease alternate;
+
+}
+
+@keyframes button {
+    from {}
+
+    to {
+        transform: translateY(15%);
+    }
+}
+
+.para img {
+    position: absolute;
+    width: 300px;
+    left: 645px;
+    top: 50px;
+    border-radius: 165px;
+    border: 6px solid green;
+
+}
+
+.about-me {
+    align-items: center;
+    margin: 55px;
+    padding: 36px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.about-me h1 {
+    color: green;
+
+    animation: about 3s ease-in 1s infinite alternate;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+@keyframes about {
+    from {
+        color: red;
+
+    }
+
+    to {
+        color: green;
+
+
+    }
+}
+
+.exper span {
+    font-weight: bold;
+    font-size: 2em;
+    width: 527px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: block;
+    margin: 20px;
+
+}
+
+.exper p {
+    font-size: 18px;
+    font-weight: none;
+    width: 440px;
+    margin: 20px;
+
+}
+
+.image img {
+    width: 218px;
+    position: absolute;
+    top: 661px;
+    right: 116px;
+    margin: 88px;
+    height: 241px;
+    border-radius: 12px;
+}
+
+.project {
+    align-items: center;
+    margin: 55px;
+    padding: 36px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.project h1 {
+    color: green;
+
+    animation: project 3s ease-in 1s infinite alternate;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+@keyframes project {
+    from {
+        color: red;
+
+    }
+
+    to {
+        color: rgb(33, 197, 33);
+
+
+    }
+}
+
+.project p {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.boxes {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 0px 62px;
+
+}
+
+.box1 {
+    text-align: center;
+    align-items: center;
+    width: 244px;
+    padding: 13px;
+    background-color: white;
+    border-radius: 9px;
+    align-items: center;
+
+
+}
+
+
+.box2 {
+    text-align: center;
+    align-items: center;
+    width: 244px;
+    padding: 13px;
+    background-color: white;
+    border-radius: 9px;
+    align-items: center;
+}
+
+.box3 {
+    text-align: center;
+    align-items: center;
+    width: 244px;
+    padding: 13px;
+    background-color: white;
+    border-radius: 9px;
+    align-items: center;
+}
+
+.box1 img {
+    width: 139px;
+
+}
+
+.box2 img {
+    width: 187px;
+}
+
+.box3 img {
+    width: 99px;
+}
+
+.contact {
+    align-items: center;
+    margin: 55px;
+    padding: 36px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0px;
+}
+
+.contact h1 {
+    color: green;
+
+    animation: contact 3s ease-in 1s infinite alternate;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+@keyframes contact {
+    from {
+        color: red;
+
+    }
+
+    to {
+        color: rgb(33, 197, 33);
+
+
+    }
+}
+
+.info {
+    margin: 30px 70px;
+}
+
+.location img {
+    width: 27px;
+    position: absolute;
+    left: 40px;
+}
+
+.email img {
+    width: 27px;
+    position: absolute;
+    left: 40px;
+}
+
+.phone img {
+    width: 27px;
+    position: absolute;
+    left: 40px;
+}
+
+.from {
+    width: 308px;
+    position: relative;
+    left: 409px;
+    bottom: 129px;
+}
+
+.from input {
+    margin: 9px;
+    width: 281px;
+    height: 32px;
+    border: 0px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+
+
+.submit {
+    background-color: green;
+    color: white;
+    border-radius: 15px;
+    font-weight: bold;
+}
